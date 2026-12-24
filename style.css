@@ -1,0 +1,61 @@
+:root {
+  color-scheme: light dark;
+  --page: #f5fbf7;
+  --text: #171d1a;
+  --soft: #4b5751;
+  --green: #076b59;
+  --line: #cfdcd5;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --page: #0f1512;
+    --text: #dee4df;
+    --soft: #a9b5ae;
+    --green: #84d6c0;
+    --line: #34403a;
+  }
+}
+body {
+  margin: 0;
+  background: var(--page);
+  color: var(--text);
+  font: 1.0625rem/1.6 Roboto, "Segoe UI", system-ui, sans-serif;
+}
+main {
+  max-width: 42rem;
+  margin: 0 auto;
+  padding: 3rem 1.25rem;
+}
+h1 { font-size: 2.5rem; line-height: 1.15; font-weight: 500; margin: 0 0 1rem; }
+h2 { font-size: 1.25rem; line-height: 1.3; font-weight: 600; margin: 2.25rem 0 .5rem; }
+p { margin: 0 0 1rem; }
+ul { margin: 0 0 1rem; padding-left: 1.25rem; }
+li { margin-bottom: .5rem; }
+.lead { font-size: 1.25rem; line-height: 1.5; }
+a { color: var(--green); }
+img {
+  display: block;
+  width: 100%;
+  max-width: 18rem;
+  height: auto;
+  margin: 2rem auto 0;
+  border: 1px solid var(--line);
+  border-radius: 1.25rem;
+}
+footer {
+  max-width: 62rem;
+  margin: 0 auto;
+  padding: 1.5rem 1.25rem 3rem;
+  color: var(--soft);
+  overflow-wrap: anywhere;
+}
+@media (min-width: 52rem) {
+  .home {
+    max-width: 62rem;
+    display: grid;
+    grid-template-columns: 1fr 18rem;
+    gap: 4rem;
+    align-items: start;
+  }
+  .home img { margin: 0; }
+}
